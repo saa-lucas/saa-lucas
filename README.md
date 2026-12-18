@@ -1,6 +1,6 @@
 <div align="center">
   <p align="center">
-    <a href="https://www.linkedin.com/in/lucas-s%C3%A1-140a66368/" target="_blank">
+    <a href="https://www.linkedin.com/in/saa-lucas/" target="_blank">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./img/header-dark.svg?v=20">
         <img src="./img/header-light.svg?v=20" alt="Lucas Sá - LinkedIn" width="100%">
@@ -10,13 +10,13 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=ffffff&background=0d1117&center=true&vCenter=true&width=500&lines=Statistics+Student+%7C+UFC;Statistical+Modeling;AWS+%7C+Python+%7C+SQL;Data+Analysis">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=000000&background=FFFFFF&center=true&vCenter=true&width=500&lines=Statistics+Student+%7C+UFC;Statistical+Modeling;AWS+%7C+Python+%7C+SQL;Data+Analysis" alt="Typing SVG">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=ffffff&background=0d1117&center=true&vCenter=true&width=600&lines=Statistics+%7C+UFC;Data+Analytics+%26+Data+Science;Statistical+Modeling;AWS+Cloud+%7C+Python+%7C+SQL">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=000000&background=FFFFFF&center=true&vCenter=true&width=600&lines=Statistics+%7C+UFC;Data+Analytics+%26+Data+Science;Statistical+Modeling;AWS+Cloud+%7C+Python+%7C+SQL" alt="Typing SVG">
   </picture>
 </p>
 
 <div align="center">
-<a href="https://www.linkedin.com/in/lucas-s%C3%A1-140a66368/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white"><img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"></picture></a><a href="mailto:saa_lucas.wrk@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=microsoft-outlook&logoColor=white"><img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=microsoft-outlook&logoColor=black" alt="Email"></picture></a><a href="http://lattes.cnpq.br/6481050681174098"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Lattes-0d1117?style=for-the-badge&logo=googlescholar&logoColor=white"><img src="https://img.shields.io/badge/Lattes-FFFFFF?style=for-the-badge&logo=googlescholar&logoColor=black" alt="Lattes"></picture></a><a href="https://orcid.org/0009-0004-5139-0915"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ORCID-0d1117?style=for-the-badge&logo=orcid&logoColor=white"><img src="https://img.shields.io/badge/ORCID-FFFFFF?style=for-the-badge&logo=orcid&logoColor=black" alt="ORCID"></picture></a>
+<a href="https://www.linkedin.com/in/saa-lucas/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white"><img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"></picture></a><a href="mailto:saa_lucas.wrk@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=microsoft-outlook&logoColor=white"><img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=microsoft-outlook&logoColor=black" alt="Email"></picture></a><a href="http://lattes.cnpq.br/6481050681174098"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Lattes-0d1117?style=for-the-badge&logo=googlescholar&logoColor=white"><img src="https://img.shields.io/badge/Lattes-FFFFFF?style=for-the-badge&logo=googlescholar&logoColor=black" alt="Lattes"></picture></a><a href="https://orcid.org/0009-0004-5139-0915"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ORCID-0d1117?style=for-the-badge&logo=orcid&logoColor=white"><img src="https://img.shields.io/badge/ORCID-FFFFFF?style=for-the-badge&logo=orcid&logoColor=black" alt="ORCID"></picture></a>
 </div>
 
 </div>
@@ -27,7 +27,7 @@
 
 <div align="center">
 
-Final-year Statistics undergraduate at the Federal University of Ceará (UFC), with a background in data analysis, statistical modeling, and cloud computing. I work with Python, SQL, R, and AWS to build analytical and data-driven solutions, with a growing focus on data engineering and scalable data workflows.
+I am completing my B.S. in Statistics at the Federal University of Ceará (UFC), where I successfully defended my undergraduate thesis in December 2026. My background combines statistical modeling, data analysis, research, and cloud computing. I work with Python, SQL, R, Stan, and AWS to develop reproducible analytical solutions. I am an AWS Certified Cloud Practitioner and hold the Databricks Fundamentals Accreditation. I am seeking junior opportunities in data analytics and data science, with a growing interest in data engineering and scalable cloud-based workflows.
 
 </div>
 
@@ -35,27 +35,33 @@ Final-year Statistics undergraduate at the Federal University of Ceará (UFC), w
 
 <div align="center">
 
-`Statistical Modeling` • `AWS Cloud` • `Data Engineering` • `Machine Learning`
+`Data Analytics` • `Statistical Modeling` • `Machine Learning` • `Data Engineering` • `AWS Cloud`
 
 </div>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/briefcase.svg?color=white"><img src="https://api.iconify.design/fa6-solid/briefcase.svg?color=black" width="20" height="20" style="vertical-align: middle;"></picture> Selected Experiences:
 
-**Research Scholar | Financial Education & Entrepreneurship** | *Federal University of Ceará (UFC)* | Aug 2026 - Present
+**Research Assistant (Scholarship) | Financial Education & Entrepreneurship** | *Federal University of Ceará (UFC)* | Aug 2026 - Present
 
-* Contributed to the research design and data collection strategy for evaluating the impact of Financial Education and Entrepreneurship workshops among beneficiaries of the Pé-de-Meia Program.
-* Participated in the development and review of structured questionnaires and in the planning of pre- and post-workshop data collection and participant pairing strategies while preserving anonymity.
-* Performed preliminary data tabulation and data processing of pre-test data, and participated in descriptive statistical analysis and methodological discussions on paired-data analysis.
+* Contributed to the methodological design and pre- and post-workshop data collection strategy for evaluating Financial Education and Entrepreneurship workshops among Pé-de-Meia Program beneficiaries.
+* Developed and reviewed structured questionnaires and helped plan participant matching across both assessment periods while preserving anonymity.
+* Organized, cleaned, and tabulated pre-test data; contributed to preliminary descriptive analyses and discussions of statistical methods for paired data.
+* Collaborated in technical meetings, analysis planning, and methodological documentation.
 
-**Technical Project Lead & Data Analyst** | *Gauss Jr.* | Jun 2025 - Aug 2026
+**Technical Coordinator & Data Analyst** | *Gauss Jr.* | Jun 2025 - Aug 2026
 
-* Led technical consulting projects involving statistical modeling, data analysis, and data processing for organizational clients.
-* Developed statistical solutions and analytical workflows using Python and R.
-* Designed and delivered intensive Python data treatment workshops through Gauss Jr. across two consecutive editions of the UFC Statistics Week (SEST), including the development of practical notebooks covering ETL challenges, Regex cleaning, and statistical imputation methodologies.
+* Coordinated technical teams and contributed to statistical consulting projects involving exploratory data analysis, data processing, statistical inference, and technical reports.
+* Developed analytical workflows using Python and R and documented methodologies and results in LaTeX.
+* Coordinated and delivered Python data treatment workshops at UFC Statistics Week (SEST 2025 and 2026), developing practical notebooks covering ETL, regular expressions, and statistical imputation.
 
-**Robotics Educator** | *Private Educational Institution*
+**Robotics Educator** | *Colégio Independência* | Jan 2023 - Oct 2025
 
-* Taught robotics and programming logic to students from early childhood through middle school for over two years, adapting complex technical concepts for diverse audiences.
+* Taught robotics, programming logic, and hands-on automation projects using Python, Arduino, and C/C++, adapting technical concepts for students from early childhood through middle school.
+
+**Business Intelligence Analyst** | *Resolve* | Jul 2020 - Dec 2020
+
+* Organized operational datasets in Excel, produced reports and monitored key indicators using pivot tables.
+* Audited and cleaned thousands of records to identify data inconsistencies affecting the credit approval process.
 
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/toolbox.svg?color=white"><img src="https://api.iconify.design/fa6-solid/toolbox.svg?color=black" width="20" height="20" style="vertical-align: middle;"></picture> My Tech Stack:
@@ -77,17 +83,19 @@ Final-year Statistics undergraduate at the Federal University of Ceará (UFC), w
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Seaborn-0d1117?style=for-the-badge&logo=python&logoColor=white"><img src="https://img.shields.io/badge/Seaborn-FFFFFF?style=for-the-badge&logo=python&logoColor=black"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Statsmodels-0d1117?style=for-the-badge&logo=python&logoColor=white"><img src="https://img.shields.io/badge/Statsmodels-FFFFFF?style=for-the-badge&logo=python&logoColor=black"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Scikit_Learn-0d1117?style=for-the-badge&logo=scikit-learn&logoColor=white"><img src="https://img.shields.io/badge/Scikit_Learn-FFFFFF?style=for-the-badge&logo=scikit-learn&logoColor=black"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Stan-0d1117?style=for-the-badge&logoColor=white"><img src="https://img.shields.io/badge/Stan-FFFFFF?style=for-the-badge&logoColor=black" alt="Stan"></picture>
 
 </div>
 
 ---
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/graduation-cap.svg?color=white"><img src="https://api.iconify.design/fa6-solid/graduation-cap.svg?color=black" width="20" height="20" style="vertical-align: middle;"></picture> Education & Credentials:
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/graduation-cap.svg?color=white"><img src="https://api.iconify.design/fa6-solid/graduation-cap.svg?color=black" width="20" height="20" style="vertical-align: middle;"></picture> Education & Training:
 
 | **Certification / Degree** | | **Institution** | | **Status** |
 | :--- | :---: | :--- | :---: | :---: |
-| **[B.S. in Statistics](https://dema.ufc.br/pt/estrutura_curricular_estatistica_2010_1/)** | <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/logo-est-dark.png"><img src="./img/logo-est-light.png" width="35"></picture></div> | [Universidade Federal do Ceará (UFC)](https://www.ufc.br/a-universidade) | <div align="center"><img src="./img/logo-ufc.png" width="35"></div> | ⚪ 2026 |
-| **[AWS re/Start Graduate](https://www.credly.com/badges/ecc9d3f7-edf5-4a58-93ff-6355cac2927b/linked_in_profile)** | <div align="center"><img src="./img/aws-re-start-graduate.png" width="35"></div> | [Escola da Nuvem](https://en.escoladanuvem.org/) | <div align="center"><img src="./img/logo-edn.png" width="35"></div> | ⚫ 2026 |
+| **[B.S. in Statistics](https://dema.ufc.br/pt/estrutura_curricular_estatistica_2010_1/)** | <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/logo-est-dark.png"><img src="./img/logo-est-light.png" width="35"></picture></div> | [Universidade Federal do Ceará (UFC)](https://www.ufc.br/a-universidade) | <div align="center"><img src="./img/logo-ufc.png" width="35"></div> | Thesis approved (Dec 2026) |
+| **[AWS re/Start Graduate](https://www.credly.com/badges/ecc9d3f7-edf5-4a58-93ff-6355cac2927b/linked_in_profile)** | <div align="center"><img src="./img/aws-re-start-graduate.png" width="35"></div> | [Escola da Nuvem](https://en.escoladanuvem.org/) | <div align="center"><img src="./img/logo-edn.png" width="35"></div> | Completed (2026) |
+| **Databricks Fundamentals Accreditation** | | Databricks Academy | | Completed (Jul 2026) |
 
 ---
 
@@ -105,12 +113,13 @@ Final-year Statistics undergraduate at the Federal University of Ceará (UFC), w
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[AWS Institutional Architecture](https://github.com/saa-lucas/AWS-Institutional-Architecture)** | Designed a highly available AWS architecture for an enrollment platform following AWS Well-Architected Framework principles. Implemented Multi-AZ RDS, Application Load Balancer (ALB), Auto Scaling, and CloudFront to improve scalability, availability, and resilience. | `AWS`, `EC2`, `RDS`, `CloudFront`, `Cloud Architecture` |
+| **Undergraduate Thesis: Comparing Raking and Bayes-Raking under Sample Sparsity** | Designed a Monte Carlo simulation study comparing traditional Raking and a Bayesian alternative across four sample sizes and 400 simulation replicates. Implemented and assessed Bayesian models in R and Stan, including MCMC diagnostics and uncertainty quantification. In the simulated scenarios, Bayes-Raking reduced domain-level mean absolute error by approximately 48–53% relative to Raking. Thesis defended and approved at UFC in December 2026. | `R`, `Stan`, `Bayesian Inference`, `Monte Carlo`, `Survey Calibration` |
+| **[AWS Institutional Architecture](https://github.com/saa-lucas/AWS-Institutional-Architecture)** | Designed a highly available AWS architecture for an enrollment platform following AWS Well-Architected Framework principles. The proposed architecture uses Multi-AZ RDS, an Application Load Balancer (ALB), Auto Scaling, and CloudFront to improve scalability, availability, and resilience. | `AWS`, `EC2`, `RDS`, `CloudFront`, `Cloud Architecture` |
 | **[Digital Journalism: Reading Retention & Audience Volume](https://github.com/saa-lucas/UFC-Statistics-Bachelor/tree/main/Digital-Journalism-Retention-Analysis)** | Originally developed during the Regression Models I course at UFC and later expanded into a scientific poster presented at the **VII Colóquio de Matemática da Região Nordeste (Recife, 2026)**. Analyzed associations between traffic volume, access device, and average reading time across UOL, G1, and Estadão using multiple linear regression and ANCOVA (M0/M1). Explored multicollinearity and model diagnostics, highlighting the limitations of statistical inference in observational data. **[Conference Poster](https://github.com/saa-lucas/UFC-Statistics-Bachelor/blob/main/Digital-Journalism-Retention-Analysis/Poster_VII_Coloquio_2026.pdf)** · **[Participation Certificate](https://github.com/saa-lucas/UFC-Statistics-Bachelor/blob/main/Digital-Journalism-Retention-Analysis/Certificado_Participacao_VII_Coloquio_2026.pdf)** | `Python`, `Statsmodels`, `ANCOVA`, `Regression Analysis` |
 | **[Vida em Padrões](https://github.com/saa-lucas/Endlos-Planner)** | Developed a behavioral data collection platform using Google Apps Script. Automated data ingestion, transformation, and dashboard generation to support longitudinal data analysis and productivity monitoring. **[Live Dashboard](https://script.google.com/macros/s/AKfycby1yGw-l90CMTFdtUk5FYGUYm-G-9Bfcx1cErJQh2k679Tlgkxn8uo9K7epEvUJtU1P/exec)** | `Apps Script`, `JavaScript`, `Data Analysis` |
 | **[Python Data Treatment Course - SEST 2026](https://github.com/saa-lucas/UFC-Statistics-Bachelor/tree/main/Extension-and-Teaching-Assistantship/2026-Python-Data-Treatment-Course-SEst)** | Designed and delivered a two-day Python data treatment workshop at UFC, covering ETL workflows, data cleaning, regular expressions, and statistical imputation through practical notebooks. | `Python`, `Pandas`, `NumPy`, `Regex`, `Data Engineering` |
-| **[Python Data Treatment Course - SEST 2025](https://github.com/saa-lucas/UFC-Statistics-Bachelor/tree/main/Extension-and-Teaching-Assistantship/2025-Python-Data-Treatment-Course-SEst/)** | Designed and delivered an introductory Python workshop during UFC's Statistics Week. Created hands-on notebooks covering data cleaning, exploratory data analysis (EDA), and data visualization using real-world datasets. | `Python`, `Pandas`, `NumPy`, `Matplotlib`, `Data Analysis` |
-| **[People Analytics Simulation](https://github.com/saa-lucas/people-analytics-simulation)** | Conducted a statistical analysis of workforce data to evaluate employee distribution, salary inequality, and age-compensation dynamics. Developed visualizations and analytical reports to extract actionable HR insights. | `Python`, `Pandas`, `Matplotlib`, `Data Analysis` |
+| **[Python Data Treatment Course - SEST 2025](https://github.com/saa-lucas/UFC-Statistics-Bachelor/tree/main/Extension-and-Teaching-Assistantship/2025-Python-Data-Treatment-Course-SEst/)** | Designed and delivered an introductory Python workshop during UFC's Statistics Week. Created hands-on notebooks covering data cleaning, exploratory data analysis (EDA), and data visualization using datasets inspired by real-world data. | `Python`, `Pandas`, `NumPy`, `Matplotlib`, `Data Analysis` |
+| **[People Analytics Simulation](https://github.com/saa-lucas/People-Analytics-Simulation)** | Conducted a statistical analysis of workforce data to evaluate employee distribution, salary inequality, and age-compensation dynamics. Developed visualizations and analytical reports to extract actionable HR insights. | `Python`, `Pandas`, `Matplotlib`, `Data Analysis` |
 | **[Spatial Statistical Analysis in R](https://github.com/saa-lucas/UFC-Statistics-Bachelor/tree/main/Minicourses/V-EPBEST-Spatial-Analysis)** | Implemented an end-to-end geospatial analysis workflow using Brazilian census data. Applied thematic mapping, point pattern analysis, and spatial interpolation (Kriging). | `R`, `geobr`, `sf`, `geoR`, `Applied Statistics` |
 
 ---
