@@ -94,7 +94,7 @@ I am completing my B.S. in Statistics at the Federal University of Ceará (UFC),
 | :--- | :---: | :--- | :---: | :---: |
 | **[B.S. in Statistics](https://dema.ufc.br/pt/estrutura_curricular_estatistica_2010_1/)** | <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/logo-est-dark.png"><img src="./img/logo-est-light.png" width="35"></picture></div> | [Universidade Federal do Ceará (UFC)](https://www.ufc.br/a-universidade) | <div align="center"><img src="./img/logo-ufc.png" width="35"></div> | Thesis approved (Dec 2026) |
 | **[AWS re/Start Graduate](https://www.credly.com/badges/ecc9d3f7-edf5-4a58-93ff-6355cac2927b/linked_in_profile)** | <div align="center"><img src="./img/aws-re-start-graduate.png" width="35"></div> | [Escola da Nuvem](https://en.escoladanuvem.org/) | <div align="center"><img src="./img/logo-edn.png" width="35"></div> | Completed (2026) |
-| **Databricks Fundamentals Accreditation** | <div align="center"><img src="https://templates.images.credential.net/1706553228549411657404043064415.png" width="35" alt="Databricks Fundamentals badge"></div> | Databricks Academy | <div align="center"><img src="./img/logo-databricks.webp" width="35" alt="Databricks Academy"></div> | Completed (2026) |
+| **[Databricks Fundamentals Accreditation](https://credentials.databricks.com/b048cb1f-12c0-487b-ba89-c57bc2156d35)** | <div align="center"><img src="https://templates.images.credential.net/1706553228549411657404043064415.png" width="35" alt="Databricks Fundamentals badge"></div> | Databricks Academy | <div align="center"><img src="./img/logo-databricks.webp" width="35" alt="Databricks Academy"></div> | Completed (2026) |
 
 ---
 
