@@ -27,7 +27,7 @@
 
 <div align="center">
 
-I am completing my B.S. in Statistics at the Federal University of Ceará (UFC), where I successfully defended my undergraduate thesis in December 2026. My background combines statistical modeling, data analysis, research, and cloud computing. I work with Python, SQL, R, Stan, and AWS to develop reproducible analytical solutions. I am an AWS Certified Cloud Practitioner and hold the Databricks Fundamentals Accreditation. I am seeking junior opportunities in data analytics and data science, with a growing interest in data engineering and scalable cloud-based workflows.
+I have completed my undergraduate studies in Statistics at the Federal University of Ceará (UFC), with experience in statistical modeling, data analysis, applied research, and cloud computing. I hold the AWS Certified Solutions Architect - Associate and AWS Certified Cloud Practitioner certifications, as well as the Databricks Fundamentals Accreditation. I work with Python, R, SQL, Stan, and AWS to develop reproducible and scalable data-driven solutions. I am seeking opportunities in data analytics, data science, and data engineering.
 
 </div>
 
@@ -92,7 +92,7 @@ I am completing my B.S. in Statistics at the Federal University of Ceará (UFC),
 
 | **Certification / Degree** | | **Institution** | | **Status** |
 | :--- | :---: | :--- | :---: | :---: |
-| **[B.S. in Statistics](https://dema.ufc.br/pt/estrutura_curricular_estatistica_2010_1/)** | <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/logo-est-dark.png"><img src="./img/logo-est-light.png" width="35"></picture></div> | [Universidade Federal do Ceará (UFC)](https://www.ufc.br/a-universidade) | <div align="center"><img src="./img/logo-ufc.png" width="35"></div> | Thesis approved (Dec 2026) |
+| **[B.S. in Statistics](https://dema.ufc.br/pt/estrutura_curricular_estatistica_2010_1/)** | <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/logo-est-dark.png"><img src="./img/logo-est-light.png" width="35"></picture></div> | [Universidade Federal do Ceará (UFC)](https://www.ufc.br/a-universidade) | <div align="center"><img src="./img/logo-ufc.png" width="35"></div> | Coursework completed (Dec 2026) |
 | **[AWS re/Start Graduate](https://www.credly.com/badges/ecc9d3f7-edf5-4a58-93ff-6355cac2927b/linked_in_profile)** | <div align="center"><img src="./img/aws-re-start-graduate.png" width="35"></div> | [Escola da Nuvem](https://en.escoladanuvem.org/) | <div align="center"><img src="./img/logo-edn.png" width="35"></div> | Completed (2026) |
 | **[Databricks Fundamentals Accreditation](https://credentials.databricks.com/b048cb1f-12c0-487b-ba89-c57bc2156d35)** | <div align="center"><img src="https://templates.images.credential.net/1706553228549411657404043064415.png" width="35" alt="Databricks Fundamentals badge"></div> | Databricks Academy | <div align="center"><img src="./img/logo-databricks.svg" width="35" alt="Databricks Academy"></div> | Completed (2026) |
 
@@ -101,7 +101,7 @@ I am completing my B.S. in Statistics at the Federal University of Ceará (UFC),
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/medal.svg?color=white"><img src="https://api.iconify.design/fa6-solid/medal.svg?color=black" width="20" height="20" style="vertical-align: middle;"></picture> Professional Certifications:
 
 <div align="center">
-  <a href="https://www.credly.com/badges/ec320c54-6fb9-470c-bb5f-efc8d0cad797/public_url" target="_blank"><img src="./img/aws-certified-cloud-practitioner.png" width="150" alt="AWS Certified Cloud Practitioner"></a><a href="https://www.credly.com/badges/d8b9368f-d036-4797-b147-007b3d6ec1b6/public_url" target="_blank"><img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="150" alt="AWS Certified Solutions Architect – Associate"></a>
+  <a href="https://www.credly.com/badges/ec320c54-6fb9-470c-bb5f-efc8d0cad797/public_url" target="_blank"><img src="./img/aws-certified-cloud-practitioner.png" width="150" alt="AWS Certified Cloud Practitioner"></a><a href="https://www.credly.com/badges/d8b9368f-d036-4797-b147-007b3d6ec1b6/public_url" target="_blank"><img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="150" alt="AWS Certified Solutions Architect - Associate"></a>
 </div>
 
 ---
