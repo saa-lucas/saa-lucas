@@ -101,12 +101,7 @@ I am completing my B.S. in Statistics at the Federal University of Ceará (UFC),
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/medal.svg?color=white"><img src="https://api.iconify.design/fa6-solid/medal.svg?color=black" width="20" height="20" style="vertical-align: middle;"></picture> Professional Certifications:
 
 <div align="center">
-  <a href="https://www.credly.com/badges/ec320c54-6fb9-470c-bb5f-efc8d0cad797/public_url" target="_blank">
-    <img src="./img/aws-certified-cloud-practitioner.png" width="150" alt="AWS Certified Cloud Practitioner">
-  </a>
-  <a href="https://www.credly.com/badges/d8b9368f-d036-4797-b147-007b3d6ec1b6/public_url" target="_blank">
-    <img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="150" alt="AWS Certified Solutions Architect – Associate">
-  </a>
+  <a href="https://www.credly.com/badges/ec320c54-6fb9-470c-bb5f-efc8d0cad797/public_url" target="_blank"><img src="./img/aws-certified-cloud-practitioner.png" width="150" alt="AWS Certified Cloud Practitioner"></a><a href="https://www.credly.com/badges/d8b9368f-d036-4797-b147-007b3d6ec1b6/public_url" target="_blank"><img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="150" alt="AWS Certified Solutions Architect – Associate"></a>
 </div>
 
 ---
