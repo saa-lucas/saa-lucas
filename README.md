@@ -17,9 +17,11 @@
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/bolt.svg?color=white"><img src="https://api.iconify.design/fa6-solid/bolt.svg?color=black" width="20" height="20" style="vertical-align: middle;"></picture> About Me
 
-I completed my undergraduate studies in Statistics at the Federal University of Ceará (UFC). I use R and Stan for statistical modeling, Python and SQL for data engineering, and AWS for cloud architecture.
+I studied Statistics at the Federal University of Ceará (UFC), where I developed a particular interest in statistical modeling, Bayesian inference and computational methods.
 
-I hold the AWS Certified Solutions Architect – Associate and AWS Certified Cloud Practitioner certifications.
+My interests have since expanded into data engineering and cloud computing. I enjoy working across different stages of a data project, from understanding how the data was collected to building the infrastructure that supports its analysis.
+
+This profile brings together my academic research, personal projects and experiments with data and cloud technologies.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/star.svg?color=white"><img src="https://api.iconify.design/fa6-solid/star.svg?color=black" width="20" height="20" style="vertical-align: middle;"></picture> Featured Projects
 
