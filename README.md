@@ -7,6 +7,7 @@
       </picture>
     </a>
   </p>
+  <p><strong>Data Scientist | Python | SQL | R | Power BI | 2x AWS Certified | Statistics (UFC)</strong></p>
 <div align="center">
 <a href="https://www.linkedin.com/in/saa-lucas/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white"><img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"></picture></a><a href="mailto:saa_lucas.wrk@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=microsoft-outlook&logoColor=white"><img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=microsoft-outlook&logoColor=black" alt="Email"></picture></a><a href="http://lattes.cnpq.br/6481050681174098"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Lattes-0d1117?style=for-the-badge&logo=googlescholar&logoColor=white"><img src="https://img.shields.io/badge/Lattes-FFFFFF?style=for-the-badge&logo=googlescholar&logoColor=black" alt="Lattes"></picture></a><a href="https://orcid.org/0009-0004-5139-0915"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ORCID-0d1117?style=for-the-badge&logo=orcid&logoColor=white"><img src="https://img.shields.io/badge/ORCID-FFFFFF?style=for-the-badge&logo=orcid&logoColor=black" alt="ORCID"></picture></a>
 </div>
@@ -17,11 +18,11 @@
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/bolt.svg?color=white"><img src="https://api.iconify.design/fa6-solid/bolt.svg?color=black" width="20" height="20" style="vertical-align: middle;"></picture> About Me
 
-I studied Statistics at the Federal University of Ceará (UFC), where I developed a particular interest in statistical modeling, Bayesian inference and computational methods.
+I hold a bachelor's degree in Statistics from the Federal University of Ceará (UFC). I like understanding how things work and breaking complex problems into smaller questions I can test with data.
 
-My interests have since expanded into data engineering and cloud computing. I enjoy working across different stages of a data project, from understanding how the data was collected to building the infrastructure that supports its analysis.
+At Gauss Jr., I used Python, SQL and R to validate data and build statistical models for consulting projects. I now help design questionnaires and analyze data for a UFC study on financial education and entrepreneurship.
 
-This profile brings together my academic research, personal projects and experiments with data and cloud technologies.
+For my thesis, I used R and Stan to investigate how reliably we can estimate outcomes for groups with few observations. I'm looking for opportunities in **data science and analytics**, with a particular interest in statistical modeling, machine learning and cloud computing.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/star.svg?color=white"><img src="https://api.iconify.design/fa6-solid/star.svg?color=black" width="20" height="20" style="vertical-align: middle;"></picture> Featured Projects
 
